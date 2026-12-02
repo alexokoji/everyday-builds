@@ -1,9 +1,9 @@
 {
  "format": 1,
- "generated": "2026-11-27T20:14:21.072Z",
+ "generated": "2026-12-02T04:58:33.021Z",
  "min_app": 14,
- "latest_app": 21,
- "latest_name": "0.9.5",
+ "latest_app": 22,
+ "latest_name": "0.9.6",
  "apk_url": "https://github.com/alexokoji/everyday-builds/raw/main/apk/everyday-latest.apk",
  "packs": [
   {
@@ -480,10 +480,10 @@
   },
   {
    "name": "vehicles_misc",
-   "file": "vehicles_misc-71c0b7ae38a11bec.pck",
-   "hash": "71c0b7ae38a11bec",
-   "size": 20606316,
-   "sha256": "34fccf4cd59b9fa1b58f59935f0e69bee6ec7f704f5495eae31a4c86ec2e81a1",
+   "file": "vehicles_misc-1f2a3044d61f7fe8.pck",
+   "hash": "1f2a3044d61f7fe8",
+   "size": 18618020,
+   "sha256": "25d74396dc6b2dcf101c405efc85a37ea1e76ea54b5cbe5e920911d439f03662",
    "required": true
   }
  ]
