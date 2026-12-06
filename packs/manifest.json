@@ -1,9 +1,9 @@
 {
  "format": 1,
- "generated": "2026-12-02T04:58:33.021Z",
+ "generated": "2026-12-06T11:00:07.990Z",
  "min_app": 14,
- "latest_app": 22,
- "latest_name": "0.9.6",
+ "latest_app": 23,
+ "latest_name": "0.9.7",
  "apk_url": "https://github.com/alexokoji/everyday-builds/raw/main/apk/everyday-latest.apk",
  "packs": [
   {
@@ -56,10 +56,10 @@
   },
   {
    "name": "business_misc",
-   "file": "business_misc-844eebb5496b9270.pck",
-   "hash": "844eebb5496b9270",
-   "size": 1204540,
-   "sha256": "60158759baba73401e61b83d02ab8c577436950662d4c9d57ead12d2e81ea7af",
+   "file": "business_misc-5afb6c9f64536dda.pck",
+   "hash": "5afb6c9f64536dda",
+   "size": 2244284,
+   "sha256": "004f52a4bac9b7d30c2208662c3ab445e684e87253ac68884d1a4c38a68fd08d",
    "required": true
   },
   {
@@ -72,10 +72,10 @@
   },
   {
    "name": "city_misc",
-   "file": "city_misc-870000ab2dd8a036.pck",
-   "hash": "870000ab2dd8a036",
-   "size": 61814832,
-   "sha256": "b597e68357bb80dea34a7671658d41095c5d1b6e7e06dc1235a22ba9a978c596",
+   "file": "city_misc-0e0fcf42fe90f066.pck",
+   "hash": "0e0fcf42fe90f066",
+   "size": 51511856,
+   "sha256": "e14b41c7d87fc1c2966a9c38a6a03b821510e16e2f98f8ee1fbc47804dfa297e",
    "required": true
   },
   {
@@ -484,6 +484,14 @@
    "hash": "1f2a3044d61f7fe8",
    "size": 18618020,
    "sha256": "25d74396dc6b2dcf101c405efc85a37ea1e76ea54b5cbe5e920911d439f03662",
+   "required": true
+  },
+  {
+   "name": "audio_misc",
+   "file": "audio_misc-0795e09a7165b459.pck",
+   "hash": "0795e09a7165b459",
+   "size": 919952,
+   "sha256": "14f2a561982d875a30ff6bc798a94abddbac02a30a669bf9513015d2ec89c3a7",
    "required": true
   }
  ]
