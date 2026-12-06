@@ -1,17 +1,17 @@
 {
  "format": 1,
- "generated": "2026-12-06T14:09:42.919Z",
+ "generated": "2026-12-06T19:22:53.937Z",
  "min_app": 14,
- "latest_app": 24,
- "latest_name": "0.9.8",
+ "latest_app": 25,
+ "latest_name": "0.9.9",
  "apk_url": "https://github.com/alexokoji/everyday-builds/raw/main/apk/everyday-latest.apk",
  "packs": [
   {
    "name": "assets_animations",
-   "file": "assets_animations-9c6f207b8cb982cf.pck",
-   "hash": "9c6f207b8cb982cf",
-   "size": 23028992,
-   "sha256": "3e4dac0d255336771253827aef534737c64a939f3c8d069555ea7be9dc13db09",
+   "file": "assets_animations-0cdc96e8e9a82b83.pck",
+   "hash": "0cdc96e8e9a82b83",
+   "size": 18939200,
+   "sha256": "c12a03472d75a22277dd8b0f6d3413a52e83c7955ce006877d842f28c70474ad",
    "required": true
   },
   {
