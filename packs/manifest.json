@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-06T19:22:53.937Z",
+ "generated": "2026-12-11T06:23:42.331042Z",
  "min_app": 14,
  "latest_app": 25,
  "latest_name": "0.9.9",
@@ -477,6 +477,14 @@
    "size": 5463880,
    "sha256": "038858e5b1322c66f12777067505220fd21144016491af609d48a880ad29f4d6",
    "required": false
+  },
+  {
+   "name": "vehicles_misc",
+   "file": "vehicles_misc-bdc3dc0131a81837.pck",
+   "hash": "bdc3dc0131a81837",
+   "size": 17074812,
+   "sha256": "07ca2c261827a2570b64fe6823dc0b1dac26dadc84e0dc7a7ea367217d2607c1",
+   "required": true
   }
  ]
 }
