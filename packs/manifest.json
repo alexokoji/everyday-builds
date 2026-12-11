@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-11T06:23:42.331042Z",
+ "generated": "2026-12-11T06:24:33.666062+00:00",
  "min_app": 14,
  "latest_app": 25,
  "latest_name": "0.9.9",
@@ -484,6 +484,14 @@
    "hash": "bdc3dc0131a81837",
    "size": 17074812,
    "sha256": "07ca2c261827a2570b64fe6823dc0b1dac26dadc84e0dc7a7ea367217d2607c1",
+   "required": true
+  },
+  {
+   "name": "map_misc",
+   "file": "map_misc-39bed24e4b026047.pck",
+   "hash": "39bed24e4b026047",
+   "size": 1422804,
+   "sha256": "16da79fa52dd4ae0c49f5ea1f04c52cfc693515875b9d487357e0ea6b00aea47",
    "required": true
   }
  ]
